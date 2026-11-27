@@ -11,7 +11,7 @@
 <meta property="og:image" content="Dave-blue-sky.jpg">
 
 <title>Quantum Labs | AI Research, Photo Restoration & Marketing Graphics | Myrtle Beach, SC</title>
-<link rel="stylesheet" href="styles.css">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{
@@ -433,33 +433,34 @@ gap: 15px;
         padding:16px !important;
     }
 }
+.preview-header{padding:.5in 0 40px;background:#050814} .preview-image-wrap{position:relative;width:100%;max-width:none;margin:0;box-shadow:0 8px 28px rgba(0,0,0,.3)} .preview-hero-image{display:block;width:100%;height:auto} .preview-person{position:absolute;left:18px;bottom:18px;max-width:210px;padding:9px 12px;border:1px solid rgba(255,220,0,.5);border-radius:10px;background:rgba(0,18,38,.74);color:#ffe600;text-align:center;line-height:1.3;text-shadow:0 1px 4px #001226} .preview-person h3{margin:0 0 2px;color:#ffe600;font-size:.9rem} .preview-person p{margin:0;color:#ffe600;font-size:.76rem} .preview-services{margin:14px auto 0;text-align:center;color:#fff;font-size:1.05rem;letter-spacing:.8px;line-height:1.45;text-shadow:0 2px 6px rgba(0,0,0,.8)} .preview-services span{display:inline-block;margin:2px 0}.preview-services span::before,.preview-services span::after{content:"";display:inline-block;width:14px;height:14px;background:#001a33;border:2px solid #33ccff;border-radius:50%;margin:0 10px;vertical-align:middle} @media(max-width:768px){.preview-services{font-size:.85rem}.preview-services span::before,.preview-services span::after{width:12px;height:12px;margin:0 6px}}
+@media(max-width:768px){
+    .preview-header{padding:.5in 0 28px}
+    .preview-image-wrap{width:100%}
+    .preview-person{position:relative;left:auto;bottom:auto;max-width:none;width:100%;padding:10px 12px;border:0;border-top:1px solid rgba(255,220,0,.45);border-radius:0;background:rgba(0,18,38,.96);text-align:center}
+    .preview-person h3{font-size:.88rem}
+    .preview-person p{font-size:.74rem}
+    .preview-services{font-size:.82rem;line-height:1.4;padding:0 10px}
+    .hero-box{width:92%;margin:26px auto 20px;padding:24px 20px;border-radius:18px}
+    .hero-box h2{font-size:1.65rem;margin-bottom:12px}
+    .hero-box p{font-size:1rem;line-height:1.55;margin-bottom:22px}
+    .hero-button{padding:14px 22px;font-size:1rem}
+}
+@media(max-width:420px){
+    .preview-header{padding-top:.5in}
+    .preview-services{font-size:.76rem}
+    .hero-box h2{font-size:1.45rem}
+}
 </style>
 </head>
 <body>
 
-<header>
-    <!-- DEVELOPER CARD WITH gary.png -->
-    <div class="header-dev-card">
-        <div class="portrait-crop-box">
-            <img src="gary.png" alt="Gary Guanciale">
-        </div>
-        <h3>Gary Guanciale</h3>
-        <p>A.I. Certified</p>
-        <p>Lead Designer &amp; Developer</p>
+<header class="preview-header">
+    <div class="preview-image-wrap">
+        <img class="preview-hero-image" src="facebook-cover-slim-clean.png" alt="Artificial Intelligence presentation with Gary Guanciale">
+        <div class="preview-person"><h3>Gary Guanciale</h3><p>A.I. Certified</p><p>Lead Designer &amp; Developer</p></div>
     </div>
-
-    <!-- LOGO CONTAINER (STAYS CENTERED) WITH OVERLAPPING SUBTITLE -->
-    <div class="logo-overlay-container">
-        <a href="index.html" class="logo-container">
-            <img src="ql-logo.jpg" alt="Quantum Labs | AI Research & Photo Restoration">
-        </a>
-        <p class="hero-subtitle">
-            <span>AI-Powered Research & Visualization</span><br>
-            <span>Professional Photo Restoration</span><br>
-            <span>Digital Marketing Graphics</span>
-        </p>
-    </div>
-
+    <p class="preview-services"><span>AI-Powered Research &amp; Visualization</span><br><span>Professional Photo Restoration</span><br><span>Digital Marketing Graphics</span></p>
 <div class="hero-box">
     <h2>Helping Small Businesses Look Like Big Businesses</h2>
     <p>
@@ -530,9 +531,10 @@ gap: 15px;
                     <div class="gallery-link">View Gallery +</div>
                 </div>
             </a>
-            <a class="photo-restoration-pay-button" href="https://buy.stripe.com/5kQaEPfLz4qtch85Vx5sA01" target="_blank" rel="noopener">Get AI Visualization<br>$50/photo</a>
-                </div>
-                <!-- Row 3: Creative Artwork -->
+            <a class="photo-restoration-pay-button" href= target="_blank" rel="noopener">Get AI Visualization<br>$50/photo</a>
+        </div>
+
+        <!-- Row 3: Creative Artwork -->
         <div class="portfolio-item">
             <a class="portfolio-gallery-link" href="creative-gallery.html">
                 <div class="split-preview">
@@ -590,3 +592,17 @@ gap: 15px;
 </p>
 </body>
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
